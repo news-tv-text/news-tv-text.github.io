@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T16:31",
+  "updated_at": "2027-01-01T22:39",
   "stats": {
-    "total_articles": 157578,
+    "total_articles": 157706,
     "analyzed": 30,
     "digests": 1,
     "by_source": {
@@ -20,7 +20,7 @@
       "GDELT: Россия/СНГ (rus)": 0,
       "GDELT: Китай (zho)": 0,
       "GDELT: Латинская Америка (spa)": 20,
-      "GDELT: Ближний Восток (ara)": 20,
+      "GDELT: Ближний Восток (ara)": 0,
       "GDELT Cloud: Европа": 0,
       "GDELT Cloud: Азия": 0,
       "GDELT Cloud: Ближний Восток": 0,
@@ -30,128 +30,128 @@
   },
   "analysis": {
     "text": "Вот аналитический обзор новостного дайджеста, составленный по заданной структуре.\n\n### 1. КЛЮЧЕВЫЕ СОБЫТИЯ\n\n**Массированная угроза БПЛА в Центральной России**\n- **Беспилотная опасность** объявлена в шести регионах: Волгоградской, Пензенской, Ярославской, Костромской, Владимирской областях и Мордовии. Это волна предупреждений, охватившая обширную территорию от юга до центра России.\n\n**Паралич региональной авиации**\n- Введены временные ограничения на работу аэропортов **Иваново**, **Ярославля** и **Череповца**. Крупнейший московский хаб **Домодедово** перешел на режим «по согласованию» (фактически — работа с перебоями).\n\n**Эскалация в Харьковской области и контроль МАГАТЭ**\n- В Харьковской области прогремели **взрывы**.\n- МАГАТЭ заявило о мониторинге ситуации, чтобы Киев **не использовал британский уран в военных целях**, что указывает на риск применения «грязной бомбы» или ядерных материалов.\n\n**Рекорды ЧМ-2022 и контракты в НХЛ**\n- **Эрлинг Холанд** (Норвегия) установил достижение, забив 7 голов на дебютном ЧМ — первый случай за 52 года.\n- **Неймар** вошел в элитарный клуб, сравнявшись с Пеле по голам на четырех мундиалях.\n- **Егор Чинахов** подписал трехлетний контракт с «Питтсбург Пингвинз».\n\n**Внутренние социальные и законодательные инициативы**\n- Госдума предложила **освободить от налогов** продажу собранных в лесу грибов и ягод (при определенных условиях).\n- Депутаты также готовят закон об обязательном направлении копий решений по административным делам потерпевшим.\n- **Треть работающих россиян** не брали больничный в течение года (данные аналитиков).\n\n**Международные инциденты и логистика**\n- В Калифорнии (США) после Дня независимости **арестовано более 400 человек**.\n- Австралийский премьер **извинился** за неудачную шутку о певице Кайли Миноуг.\n- **15 из 20 судов с удобрениями** освобождены из-под ареста в Ормузском проливе — сигнал о разрядке в цепочках поставок продовольствия.\n\n### 2. СВЯЗИ МЕЖДУ РЕГИОНАМИ\n\n- **БПЛА и логистический коллапс.** Прямая причинно-следственная связь: объявление беспилотной опасности в **Ярославской, Владимирской, Костромской** областях привело к введению временных ограничений в аэропортах **Иваново, Ярославля и Череповца**. Домодедово, находясь в Московской области, перешел на усиленный режим как реакция на общую угрозу в ЦФО.\n- **Украинский фронт и ядерная безопасность.** Взрывы в **Харьковской области** на фоне заявлений МАГАТЭ о британском уране формируют единый контекст: риск тактического применения радиоактивных материалов в зоне конфликта. Контроль агентства напрямую увязан с эскалацией на востоке Украины.\n- **Глобальный рынок удобрений.** Разблокировка судов в **Ормузском проливе** (Иран/ОАЭ) логически связана с продовольственной безопасностью РФ и мира. На фоне внутренних инициатив (налог на грибы) эта новость показывает контраст: РФ стимулирует сбор дикоросов, а глобальный Юг размораживает поставки химудобрений.\n- **Спорт как зеркало депопуляции?** На фоне позитивных спортивных рекордов (Холанд, Неймар, Чинахов) новость о том, что **треть россиян не ходят на больничный**, может указывать либо на высокую производительность, либо (что вероятнее) на страх потери дохода и дефицит кадров — скрытый кризис на рынке труда.\n\n### 3. ПАТТЕРНЫ И ТРЕНДЫ\n\n- **Пространственный паттерн «кольцо угрозы».** Угроза БПЛА охватила практически все регионы **Верхнего Поволжья** (Ярославская, Костромская, Владимирская, Ивановская) плюс южный фланг (Волгоградская) и Мордовию. Это не точечные инциденты, а **системное давление на транспортную инфраструктуру центральной части РФ**.\n- **Дублирование информации разными источниками.** Заголовки о БПЛА и закрытии аэропортов повторяются у ТАСС, РИА Новости и Интерфакса почти дословно. Это говорит о **высокой степени тревожности** редакций и стремлении максимально быстро продублировать экстренную информацию, а также об отсутствии новых фактов после первого сообщения.\n- **Сезонный и ситуационный тренд в США.** Аресты более 400 человек в Калифорнии после Дня независимости — повторяющийся ежегодный паттерн (массовые задержания после праздничных беспорядков) на фоне общего роста преступности в мегаполисах США.\n- **Сдвиг в трудовой этике.** Данные о том, что треть россиян не берут больничные, коррелируют с трендом на «присутствие любой ценой» (presenteeism). Это может быть следствием ужесточения контроля (закон об административных делах — смежный сигнал) или неформальной занятости.\n\n### 4. НЕОЖИДАННЫЕ ИНСАЙТЫ\n\n- **«Эбола» на фоне БПЛА.** Новость о возможном длительном выявлении вируса Эболы у переболевших (до полугода) резко контрастирует с военно-технической повесткой. Это может быть отложенным инфоповодом, готовящим общественное мнение к возможным **биологическим угрозам** в зоне СВО или тропических регионах, куда перемещается логистика РФ.\n- **Контраст «грибы-ракеты».** Законопроект о безналоговой продаже грибов выглядит почти иронично на фоне закрытых аэропортов и беспилотной опасности. Создается образ двойственности: власть стимулирует население к **«натуральному хозяйству»** и выживанию, одновременно перекрывая транспортные артерии.\n- **«Серп и Молот» как символ.** Отмена остановки поездов МЦД-4 на станции с советской символикой «Серп и Молот» (с 6 июля) случайно совпадает по времени с волной БПЛА. Символическая «пролетка без остановки» мимо коммунистического символа может быть прочитана как метафора **прощания с эпохой безопасности** или военно-административного транзита.\n- **Тишина в небе vs голос в эфире.** Глава Тувы обещает оперативно сообщать о поисках пропавших девочек — это единичная гуманитарная новость на фоне массы «жестких» сообщений. Она обнажает тревожное противоречие: пока одни регионы парализованы дронами, в других ищут детей, и государство гарантирует лишь **информационное сопровождение**, а не физическую защиту.",
-    "created_at": "2027-01-01 16:31:49"
+    "created_at": "2027-01-01 22:39:45"
   },
   "recent_articles": [
     {
-      "source": "ТАСС",
-      "title": "Путин удостоил дирижера Дмитряка ордена \"За заслуги в культуре и искусстве\"",
-      "url": "https://tass.ru/obschestvo/28471169",
-      "published_at": "2027-01-01T16:24:34+00:00"
-    },
-    {
-      "source": "DW (Германия)",
-      "title": "Pope Leo calls for peace and salvation in New Year's message",
-      "url": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2027-01-01T16:24:00+00:00"
+      "source": "РИА Новости",
+      "title": "В Киеве заявили о готовящейся смене власти на Украине",
+      "url": "https://ria.ru/20270102/ukraina-2142870025.html",
+      "published_at": "2027-01-01T22:33:32+00:00"
     },
     {
       "source": "РИА Новости",
-      "title": "Туск назвал три своих новогодних обещания на 2027 год",
-      "url": "https://ria.ru/20270101/tusk-2142850641.html",
-      "published_at": "2027-01-01T16:23:57+00:00"
-    },
-    {
-      "source": "РИА Новости",
-      "title": "Граждане Турции назвали главную проблему страны",
-      "url": "https://ria.ru/20270101/turtsiya-2142850464.html",
-      "published_at": "2027-01-01T16:23:33+00:00"
-    },
-    {
-      "source": "BBC World",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T16:22:45+00:00"
-    },
-    {
-      "source": "РИА Новости",
-      "title": "Стубб совершает ошибку, называя Россию угрозой для Финляндии, заявил Мема",
-      "url": "https://ria.ru/20270101/stubb-2142850322.html",
-      "published_at": "2027-01-01T16:18:33+00:00"
-    },
-    {
-      "source": "РИА Новости",
-      "title": "В Нижегородской области девять человек пострадали из-за пиротехники",
-      "url": "https://ria.ru/20270101/pirotekhnika-2142849951.html",
-      "published_at": "2027-01-01T16:14:32+00:00"
-    },
-    {
-      "source": "DW (Германия)",
-      "title": "Europe's crucial elections: What to expect in 2027",
-      "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-all-1573-rdf",
-      "published_at": "2027-01-01T16:14:00+00:00"
+      "title": "В Курской области объявили траур в память о погибших после атаки по Льгову",
+      "url": "https://ria.ru/20270102/lgov-2142869854.html",
+      "published_at": "2027-01-01T22:32:06+00:00"
     },
     {
       "source": "ТАСС",
-      "title": "Во Франции число домохозяйств без света из-за шторма возросло до 400 тыс.",
-      "url": "https://tass.ru/proisshestviya/28471159",
-      "published_at": "2027-01-01T16:13:59+00:00"
+      "title": "На Камчатке после шторма открыли дорогу к рыболовецкому поселку",
+      "url": "https://tass.ru/obschestvo/28471323",
+      "published_at": "2027-01-01T22:31:11+00:00"
+    },
+    {
+      "source": "РИА Новости",
+      "title": "Хакеры взломали портал электронных госуслуг Литвы",
+      "url": "https://ria.ru/20270102/hakery-2142869524.html",
+      "published_at": "2027-01-01T22:24:28+00:00"
+    },
+    {
+      "source": "ТАСС",
+      "title": "Fars: в городе Мешхед в Иране произошли взрывы",
+      "url": "https://tass.ru/mezhdunarodnaya-panorama/28471321",
+      "published_at": "2027-01-01T22:23:50+00:00"
+    },
+    {
+      "source": "ТАСС",
+      "title": "В ГД рассказали, как изменятся правила разворотов и обгона на перекрестках",
+      "url": "https://tass.ru/obschestvo/28471319",
+      "published_at": "2027-01-01T22:22:37+00:00"
+    },
+    {
+      "source": "РИА Новости",
+      "title": "На северо-востоке Ирана прогремели три взрыва, пишут СМИ",
+      "url": "https://ria.ru/20270102/iran-2142869411.html",
+      "published_at": "2027-01-01T22:22:21+00:00"
     },
     {
       "source": "Интерфакс",
-      "title": "Белый дом связал развитие дронов на Кубе с КНР и не исключил участие России",
-      "url": "https://www.interfax.ru/world/1140067",
-      "published_at": "2027-01-01T16:13:00+00:00"
-    },
-    {
-      "source": "ТАСС",
-      "title": "Бразильский футболист Салес умер в возрасте 24 лет",
-      "url": "https://tass.ru/sport/28471167",
-      "published_at": "2027-01-01T16:12:12+00:00"
+      "title": "Тегеран обещает дать решительный ответ в случае новой атаки США",
+      "url": "https://www.interfax.ru/world/1140079",
+      "published_at": "2027-01-01T22:22:00+00:00"
     },
     {
       "source": "РИА Новости",
-      "title": "Синоптики рассказали о погоде в Москве 2 января",
-      "url": "https://ria.ru/20270101/moskva-2142849783.html",
-      "published_at": "2027-01-01T16:11:14+00:00"
+      "title": "В Госдуме рассказали, какие выплаты вырастут автоматически в 2027 году",
+      "url": "https://ria.ru/20270102/posobiya-2142869222.html",
+      "published_at": "2027-01-01T22:17:22+00:00"
     },
     {
-      "source": "РИА Новости",
-      "title": "Путин разрешил сделки с пакетами акций двух \"дочек\" \"Россетей\"",
-      "url": "https://ria.ru/20270101/putin-2142849633.html",
-      "published_at": "2027-01-01T16:09:56+00:00"
+      "source": "GDELT: Латинская Америка (spa) (acento.com.do)",
+      "title": "Colombia empieza el 2027 con bombardeos militares que dejan una treintena de muertos",
+      "url": "https://acento.com.do/internacional/colombia-empieza-el-2027-con-bombardeos-militares-que-dejan-una-treintena-de-muertos-9817859.html",
+      "published_at": "2027-01-01T22:15:00+00:00"
     },
     {
-      "source": "NYT World",
-      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-      "published_at": "2027-01-01T16:09:08+00:00"
+      "source": "GDELT: Латинская Америка (spa) (tiempodesanjuan.com)",
+      "title": "Vacaciones en Chile : cuánto más rinde el peso argentino este verano en comparación con 2026",
+      "url": "https://www.tiempodesanjuan.com/chile/vacaciones-en-chile-cuanto-mas-rinde-el-peso-argentino-este-verano-en-comparacion-con-2026_1798825681",
+      "published_at": "2027-01-01T22:15:00+00:00"
     },
     {
-      "source": "РИА Новости",
-      "title": "Во Франции число домохозяйств без света из-за шторма возросло до 400 тысяч",
-      "url": "https://ria.ru/20270101/frantsija-2142849481.html",
-      "published_at": "2027-01-01T16:08:30+00:00"
+      "source": "GDELT: Латинская Америка (spa) (argentinaforestal.com)",
+      "title": "El Niño 2026 - 2027 | Paraguay enfrenta una catástrofe climática sin precedentes con lluvias intensas , inundaciones , víctimas fatales , comunidades aisladas y familias desplazadas",
+      "url": "https://www.argentinaforestal.com/2026/12/30/el-nino-2026-2027-paraguay-enfrenta-una-catastrofe-climatica-sin-precedentes-con-lluvias/",
+      "published_at": "2027-01-01T22:15:00+00:00"
     },
     {
-      "source": "ТАСС",
-      "title": "Названы виды заболеваний с гарантией бесплатной медпомощи в 2027 году",
-      "url": "https://tass.ru/obschestvo/28471161",
-      "published_at": "2027-01-01T16:08:12+00:00"
+      "source": "GDELT: Латинская Америка (spa) (tiempodesanjuan.com)",
+      "title": "¿ Cuántas palabras de cocina criolla siguen vivas ? El vocabulario sanjuanino publicado hace 43 años que hoy sorprende",
+      "url": "https://www.tiempodesanjuan.com/san-juan/cuantas-palabras-de-cocina-criolla-siguen-vivas-el-vocabulario-sanjuanino-publicado-hace-43-anos-que-hoy-sorprende_1798837774",
+      "published_at": "2027-01-01T22:15:00+00:00"
     },
     {
-      "source": "Интерфакс",
-      "title": "Менеджер ММА Тарасов сомневается, что Волков станет следующим претендентом на титул UFC",
-      "url": "https://www.sport-interfax.ru/1140066",
-      "published_at": "2027-01-01T16:07:00+00:00"
+      "source": "GDELT: Латинская Америка (spa) (plumaslibres.com.mx)",
+      "title": "Muere motociclista de 29 años tras derrapar en Ixtaczoquitlán",
+      "url": "https://plumaslibres.com.mx/2027/01/01/muere-motociclista-de-29-anos-tras-derrapar-en-ixtaczoquitlan/",
+      "published_at": "2027-01-01T22:15:00+00:00"
     },
     {
-      "source": "NYT World",
-      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-      "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-      "published_at": "2027-01-01T16:06:53+00:00"
+      "source": "GDELT: Латинская Америка (spa) (latercera.com)",
+      "title": "Jeannette Jara apunta al  bencinazo  de Kast por alza del desempleo :  Generó una agudización tremenda",
+      "url": "https://www.latercera.com/politica/noticia/jeannette-jara-apunta-al-bencinazo-de-kast-por-alza-del-desempleo-genero-una-agudizacion-tremenda/",
+      "published_at": "2027-01-01T22:15:00+00:00"
     },
     {
-      "source": "РИА Новости",
-      "title": "Число погибших из-за схода лавин в Джамму и Кашмире достигло 72 человек",
-      "url": "https://ria.ru/20270101/lavina-2142849351.html",
-      "published_at": "2027-01-01T16:05:56+00:00"
+      "source": "GDELT: Латинская Америка (spa) (crhoy.com)",
+      "title": "Planifique los impuestos de su negocio siguiendo estos consejos",
+      "url": "https://crhoy.com:443/economia/planifique-los-impuestos-de-su-negocio-siguiendo-estos-consejos/",
+      "published_at": "2027-01-01T22:15:00+00:00"
     },
     {
-      "source": "РИА Новости",
-      "title": "Стубб в Новый год призвал держать оружие заряженным",
-      "url": "https://ria.ru/20270101/stubb-2142848900.html",
-      "published_at": "2027-01-01T16:03:00+00:00"
+      "source": "GDELT: Латинская Америка (spa) (elliberal.com.ar)",
+      "title": "Tres familiares murieron por la explosión de un potente artefacto pirotécnico - Un jubilado de 60 años , su hijo policía y su yerno murieron tras el estallido de un artefacto pirotécnico . Un vecino sufrió heridas leves y la Policía investiga el orig...",
+      "url": "https://www.elliberal.com.ar/nota/102973/2027/01/tres-familiares-murieron-por-la-explosion-de-un-potente-artefacto-pirotecnico",
+      "published_at": "2027-01-01T22:15:00+00:00"
+    },
+    {
+      "source": "GDELT: Латинская Америка (spa) (losandes.com.ar)",
+      "title": "Los senadores comenzaron 2027 con sueldos superiores a los $13 millones : deben decidir si donan o no el aumento",
+      "url": "https://www.losandes.com.ar/politica/los-senadores-comenzaron-2027-sueldos-superiores-los-13-millones-deben-decidir-si-donan-o-no-el-aumento-n6019956",
+      "published_at": "2027-01-01T22:15:00+00:00"
+    },
+    {
+      "source": "GDELT: Латинская Америка (spa) (antorchadeportiva.com)",
+      "title": "Antigua oficializa la incorporación de Julio Demian Vila - Antorcha Deportiva : Deportes Guatemala",
+      "url": "https://antorchadeportiva.com/antigua-oficializa-la-incorporacion-de-julio-demian-vila/",
+      "published_at": "2027-01-01T22:15:00+00:00"
+    },
+    {
+      "source": "GDELT: Латинская Америка (spa) (cronicaviva.com.pe)",
+      "title": "OpenAI y Anthropic presentaron soluciones a tres Problemas del Milenio durante el 2026 » Crónica Viva",
+      "url": "https://www.cronicaviva.com.pe/openai-y-anthropic-presentaron-soluciones-a-tres-problemas-del-milenio-en-el-ano-2026/",
+      "published_at": "2027-01-01T22:15:00+00:00"
     }
   ]
 }
